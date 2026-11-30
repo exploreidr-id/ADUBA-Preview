@@ -1,5 +1,28 @@
 <div align="center">
 
+  <img src="image_7254ea4a.jpg"
+       alt="ADUBA Chain Logo"
+       width="180">
+
+  <h1>ADUBA — Founder & Investor Preview</h1>
+
+  <p>
+    <strong>Building the Foundation for an Independent Blockchain Ecosystem</strong>
+  </p>
+
+  <p>
+    A project preview website introducing ADUBA's vision,
+    technology direction, development roadmap, and collaboration opportunities.
+  </p>
+
+  <p>
+    <a href="https://aduba.io">Official Website</a>
+  </p>
+
+</div>
+
+<div align="center">
+
   <h1>ADUBA — Founder & Investor Preview</h1>
 
   <p>
